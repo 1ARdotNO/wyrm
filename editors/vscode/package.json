@@ -6,7 +6,7 @@
   "publisher": "1ARdotNO",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/1ARdotNO/wyrm" },
-  "engines": { "vscode": "^1.149.1" },
+  "engines": { "vscode": "^1.150.0" },
   "categories": ["Linters", "Programming Languages"],
   "activationEvents": ["onLanguage:yaml", "workspaceContains:**/*.otm.yaml"],
   "main": "./dist/extension.js",
@@ -59,8 +59,8 @@
     "vscode-languageclient": "^12.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@types/vscode": "^1.146.0",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "^1.150.0",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   }

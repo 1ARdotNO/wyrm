@@ -177,9 +177,9 @@ checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
 
 [[package]]
 name = "hcl-edit"
-version = "0.10.3"
+version = "0.10.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "93b36296c5bd9b6192733fe8cb648188b07d796e91f82a1889b8014604b04961"
+checksum = "675bbb3c820f47a80c9daec05ba0c4ac8130270f2e49e07d5db42a6ffcc397fd"
 dependencies = [
  "fnv",
  "hcl-primitives",
@@ -190,9 +190,9 @@ dependencies = [
 
 [[package]]
 name = "hcl-primitives"
-version = "0.2.1"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "37bbcd941c0f474bc54d3a4db7ebe06875caf985f69fc1a4f773685f36940d2f"
+checksum = "24432d85eb2e6c1b73ba1062ecbbc7e3d7d22b7e5dcd6c5e555e61f09eb12cd4"
 dependencies = [
  "compact_str",
  "itoa",
@@ -203,9 +203,9 @@ dependencies = [
 
 [[package]]
 name = "hcl-rs"
-version = "0.20.4"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "302a90b0bde3e1de26046ee6e3c0adf4447ebd88a1af608be02565ab0dd9b851"
+checksum = "7490b26aebd37d6c8d99594c801dfcbac4ed564de1a2ee5911e5cc2268729860"
 dependencies = [
  "hcl-edit",
  "hcl-primitives",
@@ -369,9 +369,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.157"
+version = "1.0.158"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
+checksum = "32677bed4724cf5acfc0a6e253be59bdf934239bd35e0e5f7c67966db69bf39a"
 dependencies = [
  "itoa",
  "memchr",
